@@ -4,7 +4,7 @@ This plugin requires the Movie Render Queue and Dataprep Editor plugins to be en
 
 Please check the page you would like to see on the sidebar for more details about the provided tools.
 
-If you have any Issue or Feature Request, please do so in the [Issues](https://github.com/Mercury-studio-svg/ArchVis-360/wiki/_new)
+If you have any Issue or Feature Request, please do so in the [Issues][(https://github.com/Mercury-studio-svg/ArchVis-360/wiki/_new)](https://github.com/Voulz/ArchVisTools/wiki)__
 
 Please wait a few days after an update of the engine to ensure I have time to test the plugin and to make any necessary adjustments.
 
